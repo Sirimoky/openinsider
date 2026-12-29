@@ -102,6 +102,15 @@
     "urn:tag:sec.gov,2008:accession-number=0001005757-25-000022"
   ],
   "seen_live_ids": [
+    "urn:tag:sec.gov,2008:accession-number=0001104659-26-141144",
+    "urn:tag:sec.gov,2008:accession-number=0001753926-26-002508",
+    "urn:tag:sec.gov,2008:accession-number=0002109337-26-000027",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511239",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511238",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511235",
+    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511231",
+    "urn:tag:sec.gov,2008:accession-number=0001185185-26-006267",
+    "urn:tag:sec.gov,2008:accession-number=0001185185-26-006266",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-511082",
     "urn:tag:sec.gov,2008:accession-number=0002170750-26-000006",
     "urn:tag:sec.gov,2008:accession-number=0001213900-26-133298",
@@ -142,16 +151,7 @@
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-511039",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-511036",
     "urn:tag:sec.gov,2008:accession-number=0001193125-26-511032",
-    "urn:tag:sec.gov,2008:accession-number=0001437749-26-040787",
-    "urn:tag:sec.gov,2008:accession-number=0001079973-26-001662",
-    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511029",
-    "urn:tag:sec.gov,2008:accession-number=0001193125-26-511028",
-    "urn:tag:sec.gov,2008:accession-number=0002157459-26-000002",
-    "urn:tag:sec.gov,2008:accession-number=0001406572-26-000007",
-    "urn:tag:sec.gov,2008:accession-number=0001213900-26-133265",
-    "urn:tag:sec.gov,2008:accession-number=0001213900-26-133264",
-    "urn:tag:sec.gov,2008:accession-number=0001213900-26-133263",
-    "urn:tag:sec.gov,2008:accession-number=0001213900-26-133261"
+    "urn:tag:sec.gov,2008:accession-number=0001437749-26-040787"
   ],
   "history_seen_filenames": [
     "edgar/data/1272732/0001193125-25-320882.txt",
